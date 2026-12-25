@@ -1,0 +1,9 @@
+{
+  "appId": "app.outherheaven.guia",
+  "appName": "Outher Heaven",
+  "webDir": "www",
+  "server": {
+    "url": "https://outherheaven.lovable.app",
+    "errorPath": "offline.html"
+  }
+}
